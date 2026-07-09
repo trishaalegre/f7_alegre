@@ -1,0 +1,76 @@
+body {
+  font-family: 'Garamond', Georgia, serif;
+  background-color: #EFE3E2; 
+  color: #1A0508;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, .card-title {
+  font-family: 'Garamond', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.header {
+  background-color: #4A0E17;
+  color: #EFE3E2;
+}
+
+.header h1 {
+  color: #EFE3E2;
+}
+
+.header p {
+  color:#EFE3E2;
+}
+
+.custom-card {
+  border: 1px solid #936F70 !important;
+  border-radius: 0px !important;
+  background-color: #ffffff;
+}
+
+.card-img-top {
+  border-radius: 0px !important;
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-title {
+  color: #4A0E17;
+}
+
+.card-text {
+  color: #763C38;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.card-button {
+  background-color: #763C38;
+  color: #EFE3E2;
+  border: none;
+  border-radius: 0px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.card-button:hover {
+  background-color: #1A0508;
+  color: #EFE3E2;
+}
+
+.footer {
+  background-color: #1A0508;
+  color: #EFE3E2;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.footer-text {
+  color: #936F70;
+}
